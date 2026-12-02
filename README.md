@@ -82,7 +82,7 @@ looking_for: Backend & AI/ML-adjacent roles at product companies
 
 <table>
 <tr>
-<td width="140"><b>Jun 2026 – Present</b></td>
+<td width="140"><b>Jun 2026 – Aug 2026</b></td>
 <td>
 <b>Backend Development Intern</b> · Central Railways (Environment & Housekeeping Wing), Indore<br/>
 <code>PostgreSQL</code> <code>Django</code> <code>Computer Vision</code> <code>REST APIs</code><br/>
@@ -182,7 +182,7 @@ Client-side finance tracker with budget/savings-goal management, rule-based spen
 
 <div align="center">
 
-💡 *Currently building the DB + ML-integration layer for a production railway CV system, while leveling up DSA in Java for competitive programming.*
+💡 *Currently leveling up DSA in Java for competitive programming.*
 
 📬 Open to **backend** and **AI/ML-adjacent** roles.
 
