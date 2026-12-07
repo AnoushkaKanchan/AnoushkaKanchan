@@ -8,7 +8,7 @@
 
 [![Email](https://img.shields.io/badge/Email-anoushka.kanchan.in%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anoushka.kanchan.in@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-AnoushkaKanchan-181717?style=for-the-badge&logo=github)](https://github.com/AnoushkaKanchan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](ADD-YOUR-LINKEDIN-URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]((http://www.linkedin.com/in/anoushkakanchan))
 [![Location](https://img.shields.io/badge/Indore-India-orange?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
@@ -114,7 +114,7 @@ Analyzed employee compensation data to identify pay disparities.
 
 Normalized schema and REST APIs that convert CV output into coach-level inspection results, with NTES integration and a decoupled AI / backend / frontend. Tested with a pytest-django suite across 6 Django apps (duplicate submissions, invalid payloads, 404s, external-service failures).
 
-**[GitHub →](ADD-REPO-URL)**
+**[GitHub →]([ADD-REPO-URL](https://github.com/AnoushkaKanchan/AI-Based-Bio-Tank-Inspection-System))**
 
 </td>
 <td width="50%" valign="top">
@@ -124,7 +124,7 @@ Normalized schema and REST APIs that convert CV output into coach-level inspecti
 
 Decoupled SPA + REST backend with RBAC and JWT auth, transactional workflows and immutable submission locks. Eliminated N+1 queries with ORM annotations (`Coalesce`, `Sum`). Deployed on Vercel, Render and Neon.
 
-**[Live →](ADD-LIVE-URL)** · **[GitHub →](ADD-REPO-URL)**
+**[Live →]([ADD-LIVE-URL](https://timesheet-management-system-five.vercel.app/))** · **[GitHub →]([ADD-REPO-URL](https://github.com/AnoushkaKanchan/timesheet-management-system))**
 
 </td>
 </tr>
@@ -136,7 +136,7 @@ Decoupled SPA + REST backend with RBAC and JWT auth, transactional workflows and
 
 HackerRank Orchestrate 2026 hackathon project. Hybrid engine that classifies messages as Notify / Digest / Mute using a priority-based rules engine with a Gemini fallback, plus OCR and voice-note handling and Pydantic-validated CSV output. Built with Claude Code.
 
-**[GitHub →](ADD-REPO-URL)**
+**[GitHub →]([ADD-REPO-URL](https://github.com/AnoushkaKanchan/hackerrank-orchestrate-september26))**
 
 </td>
 <td width="50%" valign="top">
@@ -168,7 +168,7 @@ Client-side finance tracker with budgets, savings goals, rule-based spending ale
 
 Browser memory game with random sequences, input validation, level progression and audio feedback. Deployed on GitHub Pages.
 
-**[GitHub →](ADD-REPO-URL)**
+**[GitHub →]([ADD-REPO-URL](https://github.com/AnoushkaKanchan/Simons_Game))**
 
 </td>
 </tr>
